@@ -1,0 +1,43 @@
+{
+  "request": {
+    "capacity": 10,
+    "initial": 8,
+    "stops": [
+      {
+        "id": "a",
+        "pickup": 5,
+        "drop": 2
+      },
+      {
+        "id": "b",
+        "pickup": 0,
+        "drop": 13
+      }
+    ]
+  },
+  "result": {
+    "load": [
+      {
+        "stop": "a",
+        "after": 11
+      },
+      {
+        "stop": "b",
+        "after": null
+      }
+    ],
+    "issues": [
+      {
+        "stop": "a",
+        "reason": "capacity_exceeded",
+        "units": 1
+      },
+      {
+        "stop": "b",
+        "reason": "drop_exceeds_load",
+        "units": 2
+      }
+    ],
+    "final": 11
+  }
+}
